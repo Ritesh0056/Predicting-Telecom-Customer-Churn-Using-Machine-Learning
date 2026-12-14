@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "docs",
+			"path": "../../docs"
+		},
+		{
+			"name": "Predicting-Telecom-Customer-Churn-Using-Machine-Learning",
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
