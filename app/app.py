@@ -6,7 +6,13 @@ st.title("Customer Churn Prediction")
 st.write("Fill in the customer details and click Predict.")
 
 # load the model made by Aryan
-model = joblib.load("telco_churn_model.joblib")
+
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+MODEL_PATH = BASE_DIR / "telco_churn_model.joblib"
+
+model = joblib.load(MODEL_PATH)
 
 yes_no = ["No", "Yes"]
 
